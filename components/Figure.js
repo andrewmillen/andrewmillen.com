@@ -47,7 +47,7 @@ export default function Figure({
       ) : null}
       {caption && (
         <figcaption
-          style={{ maxWidth: width }}
+          style={{ maxWidth: Number(width) }}
           className={`mt-2 lg:mt-4 ${centered ? "text-center px-4" : ""}`}
         >
           <span
